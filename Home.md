@@ -6,8 +6,11 @@
 
 [comment]: # ("Manual에는 기본적인 사용법, 사용사 사전 사용 방법, 기분석 사전 사용 방법, Own 데이터를 이용한 트레이닝 방법, 품사표, 벤치마킹 결과가 포함되어 있어야함)
 
+## References
+* [[API]]
+* [[FAQ]]
 
 ## Examples
 * [[Analysis using Java]]
 * [[Analysis using Spark]]
-* [[Analysis using command tools]]
+* [[Analysis using Terminal]]
