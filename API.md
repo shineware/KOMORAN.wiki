@@ -3,8 +3,8 @@
 
 `public Komoran(String modelPath)`
 
-`setFWDic`
+`public void setFWDic(String filename)`
 
-`setUserDic`
+`public void setUserDic(String userDic)`
 
-`analyze`
+`public KomoranResult analyze(String sentence)`
