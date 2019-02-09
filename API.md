@@ -14,8 +14,11 @@
     * 기본적으로 제공되는 트레이닝 데이터 튜닝으로 고유명사의 과인식을 완화할 수 있습니다.
 
 `public Komoran(String modelPath)`
+* Komoran 생성자로 학습된 모델의 path를 선택해야합니다.
+* Komoran에서 제공되는 trainer를 통해 학습된 모델을 필요로 합니다. (추후 제공 예정)
 
 `public void setFWDic(String filename)`
+* 형태소 분석 시 기분석 사전을 적용합니다.
 
 `public void setUserDic(String userDic)`
 
