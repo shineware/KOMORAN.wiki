@@ -9,6 +9,8 @@
 
 `public KomoranResult analyze(String sentence)`
 
+`public List<KomoranResult> analyze(List<String> sentences, int thread)`
+
  ### KomoranResult API
 `public List<String> getNouns()`
 
