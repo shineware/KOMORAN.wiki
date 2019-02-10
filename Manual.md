@@ -63,5 +63,9 @@ komoran.setFWDic("user_data/fwd.user");
 ### 자신만의 트레이닝 데이터를 이용한 모델 생성
 WIP
 ### 품사표
-
+아래 링크에서 KOMORAN 품사 태그를 참고하시기 바랍니다.   
+https://ratsgo.github.io/from%20frequency%20to%20semantics/2017/05/10/postag/
 ### 벤치 마킹 결과
+아래 링크에서 KOMORAN과 다른 형태소 분석기들 간의 비교 실험한 내용을 확인하실 수 있습니다.   
+분석 결과를 보면 KOMORAN에서 기본으로 제공하는 FULL 버전을 사용한 것으로 판단됩니다.   
+https://iostream.tistory.com/144
