@@ -1,0 +1,1 @@
+Copyright © 2019 [Shineware](https://www.shineware.co.kr/)
