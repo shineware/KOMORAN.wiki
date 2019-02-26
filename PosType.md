@@ -1,6 +1,6 @@
 ### 품사표
 
-KOMORAN은 [21세기 세종계획](https://ithub.korean.go.kr/user/introductionManager.do)에서 [사용한 품사표](http://www.korean.go.kr/common/download.do;front=B949B55881C893BDB988D7EBCAB12CD8?file_path=reportData&c_file_name=b077cde8-d034-47fe-8788-9aa505289660_0.pdf&o_file_name=(21%EC%84%B8%EA%B8%B0%20%EC%84%B8%EC%A2%85%EA%B3%84%ED%9A%8D)%EA%B5%AD%EC%96%B4%20%EA%B8%B0%EC%B4%88%EC%9E%90%EB%A3%8C%20%EA%B5%AC%EC%B6%95.pdf&downGubun=reportDataViewForm&report_seq=356)<sup id="a1">[1](#f1)</sup>를 따르고 있으며, 이는 아래와 같습니다.
+KOMORAN은 [21세기 세종계획](https://ithub.korean.go.kr/user/introductionManager.do)에서 [사용한 품사표](http://www.korean.go.kr/common/download.do;front=B949B55881C893BDB988D7EBCAB12CD8?file_path=reportData&c_file_name=b077cde8-d034-47fe-8788-9aa505289660_0.pdf&o_file_name=(21%EC%84%B8%EA%B8%B0%20%EC%84%B8%EC%A2%85%EA%B3%84%ED%9A%8D)%EA%B5%AD%EC%96%B4%20%EA%B8%B0%EC%B4%88%EC%9E%90%EB%A3%8C%20%EA%B5%AC%EC%B6%95.pdf&downGubun=reportDataViewForm&report_seq=356)<sup name="a1">[1](#f1)</sup>를 따르고 있으며, 이는 아래와 같습니다.
 
 | 대분류        | 소분류                            | 세분류                            |
 | -------       | -------                           | -------                           |
@@ -52,4 +52,4 @@ KOMORAN은 [21세기 세종계획](https://ithub.korean.go.kr/user/introductionM
 
 <hr noshade>
 
-<sup id="f1">[1](#footnote1)</sup> 김홍규 외, 『21세기 세종계획 국어 기초자료 구축』, 문화관광부(2004), p.126 [↩](#a1)
+<sup name="f1">[1](#footnote1)</sup> 김홍규 외, 『21세기 세종계획 국어 기초자료 구축』, 문화관광부(2004), p.126 [↩](#a1)
