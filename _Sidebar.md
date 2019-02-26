@@ -5,6 +5,7 @@
 ### References
 * [API 소개](./API)
 * [자주 묻는 질문&답변(FAQ)](./FAQ)
+* [품사표](./PosType)
 
 ### Examples
 * Analysis using Java _(준비 중)_
