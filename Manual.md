@@ -10,7 +10,7 @@
 ```java
 //KOMORAN에서 기본으로 제공되는 LIGHT 모델 사용
 Komoran komoran = new Komoran(DEFAULT_MODEL.LIGHT);
-//사용자 사전 적용. user_data/dic.user가 아닌 원하는 위치에 생성한 후 경로만 지정해주면 됩니다.
+//사용자 사전 적용. 원하는 위치에 사용자 사전 파일을 생성한 후 경로만 지정해주면 됩니다.
 komoran.setUserDic("user_data/dic.user");
 ```
 
