@@ -16,6 +16,7 @@ komoran.setUserDic("user_data/dic.user");
 
 #### File Format
 사용사 사전의 포맷은 `[단어] [\t] [품사]`로 구성되어 있어야 합니다.  
+단어는 아래 예제의 "바람과 함께 사라지다"와 같이 띄어쓰기가 허용됩니다.  
 형태소의 품사를 적지 않으면 기본적으로 고유명사(NNP)로 인지합니다.  
 라인의 시작에 `#`으로 주석 처리가 가능합니다.  
 ```
@@ -46,7 +47,7 @@ komoran.setUserDic("user_data/dic.user");
 ```java
 //KOMORAN에서 기본으로 제공되는 LIGHT 모델 사용
 Komoran komoran = new Komoran(DEFAULT_MODEL.LIGHT);
-//기분석 사전 적용. user_data/fwd.user가 아닌 원하는 위치에 생성한 후 경로만 지정해주면 됩니다.
+//기분석 사전 적용. 원하는 위치에 기분석 사전 파일을 생성한 후 경로만 지정해주면 됩니다.
 komoran.setFWDic("user_data/fwd.user");
 ```
 
